@@ -1,0 +1,170 @@
+@media(max-width: 1600px){
+    
+    
+    
+.text{
+    font-size: 1.8rem;
+}
+    
+    
+.characteristic__wrapper{
+    width: 90%;
+}
+}
+
+
+@media (max-width: 1024px){
+    .languages-wrapper{
+        flex-direction: column;
+        align-items: center;
+    }
+    .languages-wrapper__descr {
+        width: 100%;
+    }
+    .languages-box {
+        width: 100%;
+    }
+    .right-text span{
+        width: 100%;
+    }
+    .title {
+        font-size: 6rem;
+    }
+    .characteristic-img__right{
+        display: none;
+    }
+    .characteristic__wrapper{
+        flex-direction: column;
+        width: 100%;
+    }
+    .descr.characteristic__descr.text{
+        width: 100%;
+    }
+    .languages-background__image{
+        top: 50%;
+        width: 100%;
+    }
+    .hero-tablet{
+        width: 70%;
+    }
+    .nice-type__img {
+        width: 65%;
+        position: relative;
+        top: 30px;
+        left: 25px;
+    }
+    .hieroglyphs-wrapper {
+        margin-top: 50px;
+    }
+    .hieroglyphs {
+        min-height: 500px;}
+        .img-right, .img-left{
+            position: relative;
+            width: 45%;
+        }
+        .latin, .cyrillic {
+            margin: 0;
+        }
+        .nice-type{
+            min-height: 1000px;
+            background-image: url('../img/nice-type__mobile.webp');
+        background-repeat:no-repeat;
+        background-position: center center;
+        background-size: 100%;
+        }
+
+
+    .hero{
+        background-color: #fff;
+        background-image: none;}
+
+        .hero-title{
+            margin-top: 50px;
+        }
+
+        .bottom-svg__mobile{
+            display: block;
+        }
+        .bottom-svg {
+            display: none;
+        }
+        
+}
+
+
+@media(max-width: 768px){
+
+    .title {
+        font-size: 5rem;
+    }
+    .characteristic-wrapper__images{
+        width: 80%;
+    }
+
+    
+}
+
+
+@media(max-width: 650px){
+
+    .title {
+        font-size: 4rem;
+    }
+    .characteristic-wrapper__images{
+        width: 80%;
+    }
+
+    footer .container{
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .logo{
+        color: #fff;
+        width: 50%;
+
+    }
+    .nice-type {
+        min-height: 720px;
+    
+        background-size: cover;}
+        .hieroglyphs{
+            min-height: 300px;
+        }
+
+        .hero-tablet{
+            width: 85%;
+        }
+        .hero-tablet{
+            bottom: 65px;
+        }
+}
+
+
+
+@media(max-width: 550px){
+
+    .title {
+        font-size: 3rem;
+    }
+    .text{
+        font-size: 1.5rem;
+    }
+    .nice-type {
+        min-height: 720px;}
+
+    
+}
+
+@media(max-width: 450px){
+    .nice-type {
+        min-height: 600px;
+    }
+    .title{
+        font-size: 2rem;
+    }
+    .text{
+        font-size: 1rem;
+    }
+}
